@@ -1,1 +1,3 @@
 # Traffic-Simulation-Project-CSCI-154-
+
+Project emulates a 4-way intersection and measures traffic throughput in varying traffic environments, as well as varying intersection structures: namely unprotected left turns against protected left turns. Varying traffic densities, plus the ability to turn pedestrians on/off was implemented. Resulting derivations were made and summarized in the given PowerPoint file (though, admittedly the PowerPoint is not in a finalized form that was presented in CSCI 154, apologies for that). A GIF of a sample run created in a python GUI library is attached with the project file.
